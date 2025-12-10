@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+.ProseMirror {
+  min-height: 200px;
+  outline: none;
+}
+
+.ProseMirror p {
+  margin: 8px 0;
+}
+
+.ProseMirror-focused {
+  border: none;
+  outline: none;
+}
